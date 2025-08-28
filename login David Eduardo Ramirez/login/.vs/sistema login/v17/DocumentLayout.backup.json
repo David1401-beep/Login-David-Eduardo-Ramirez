@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC461C9-21CF-4FA3-A08C-F1AD6EED82F5}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\login david eduardo ramirez\\login\\modelos\\conexiondb\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC461C9-21CF-4FA3-A08C-F1AD6EED82F5}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexiondb\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\usercontrols\\frminiciarsesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\usercontrols\\frminiciarsesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\usercontrols\\frmregistrarse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\usercontrols\\frmregistrarse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\usercontrols\\frminiciarsesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\usercontrols\\frminiciarsesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\formularios\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\formularios\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC461C9-21CF-4FA3-A08C-F1AD6EED82F5}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\modelos\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC461C9-21CF-4FA3-A08C-F1AD6EED82F5}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\formularios\\frminiciaroregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frminiciaroregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\formularios\\frminiciaroregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frminiciaroregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\vistas\\usercontrols\\frmregistrarse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A12BB5A-16BF-4BB5-8815-C605BC9B38AE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\usercontrols\\frmregistrarse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmIniciaroRegistrar.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Formularios\\frmIniciaroRegistrar.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmIniciaroRegistrar.cs",
+              "ToolTip": "C:\\Users\\LAB02-EQ11\\Desktop\\login\\Vistas\\Formularios\\frmIniciaroRegistrar.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\LAB02-EQ11\\Desktop\\login\\Vistas\\Formularios\\frmIniciaroRegistrar.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T23:31:30.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmIniciarSesion.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\userControls\\frmIniciarSesion.cs",
+              "RelativeDocumentMoniker": "Vistas\\userControls\\frmIniciarSesion.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\userControls\\frmIniciarSesion.cs",
+              "RelativeToolTip": "Vistas\\userControls\\frmIniciarSesion.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:38:24.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Formularios\\frmDashboard.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmDashboard.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Formularios\\frmDashboard.cs",
+              "RelativeToolTip": "Vistas\\Formularios\\frmDashboard.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:46:23.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmRegistrarse.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\userControls\\frmRegistrarse.cs",
+              "RelativeDocumentMoniker": "Vistas\\userControls\\frmRegistrarse.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\userControls\\frmRegistrarse.cs",
+              "RelativeToolTip": "Vistas\\userControls\\frmRegistrarse.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwC4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:37:33.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Modelos\\ConexionDB\\Conexion.cs",
+              "RelativeDocumentMoniker": "Modelos\\ConexionDB\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Modelos\\ConexionDB\\Conexion.cs",
+              "RelativeToolTip": "Modelos\\ConexionDB\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:35:17.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmDashboard.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Formularios\\frmDashboard.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmDashboard.cs",
+              "ToolTip": "C:\\Users\\LAB02-EQ11\\Desktop\\login\\Vistas\\Formularios\\frmDashboard.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\LAB02-EQ11\\Desktop\\login\\Vistas\\Formularios\\frmDashboard.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:39:42.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Modelos\\Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Modelos\\Entidades\\Usuario.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Usuario.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:36:57.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmIniciaroRegistrar.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Formularios\\frmIniciaroRegistrar.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmIniciaroRegistrar.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Formularios\\frmIniciaroRegistrar.cs",
+              "RelativeToolTip": "Vistas\\Formularios\\frmIniciaroRegistrar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:28:53.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmIniciarSesion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\userControls\\frmIniciarSesion.cs",
+              "RelativeDocumentMoniker": "Vistas\\userControls\\frmIniciarSesion.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\userControls\\frmIniciarSesion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\userControls\\frmIniciarSesion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:38:22.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Program.cs",
+              "RelativeDocumentMoniker": "Vistas\\Program.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\Program.cs",
+              "RelativeToolTip": "Vistas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:41:43.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmRegistrarse.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\login David Eduardo Ramirez\\login\\Vistas\\userControls\\frmRegistrarse.cs",
+              "RelativeDocumentMoniker": "Vistas\\userControls\\frmRegistrarse.cs",
+              "ToolTip": "C:\\Users\\LAB02-EQ11\\Desktop\\login\\Vistas\\userControls\\frmRegistrarse.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\LAB02-EQ11\\Desktop\\login\\Vistas\\userControls\\frmRegistrarse.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:37:30.319Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
